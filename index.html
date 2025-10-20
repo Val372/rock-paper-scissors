@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Stein, Papier, Schere</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🪨📄✂️ Stein, Papier, Schere</h1>
+
+  <div class="game-container">
+    <div class="choices">
+      <div class="choice" id="stein" data-choice="stein">
+        <img src="https://img.icons8.com/emoji/96/rock-emoji.png" alt="Stein">
+        <p>Stein</p>
+      </div>
+      <div class="choice" id="papier" data-choice="papier">
+        <img src="https://img.icons8.com/emoji/96/page-facing-up.png" alt="Papier">
+        <p>Papier</p>
+      </div>
+      <div class="choice" id="schere" data-choice="schere">
+        <img src="https://img.icons8.com/emoji/96/scissors-emoji.png" alt="Schere">
+        <p>Schere</p>
+      </div>
+    </div>
+
+    <div class="result" id="result"></div>
+    <div class="score" id="score"></div>
+    <div class="final" id="final"></div>
+
+    <button id="restart">🔄 Neues Spiel</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
